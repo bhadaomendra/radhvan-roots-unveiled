@@ -66,7 +66,7 @@ function CordycepsStudyPage() {
         hindi="प्रकृति को समझना, उसकी गहराई को जानने की पहली सीढ़ी है।"
         english="Understanding nature is the first step to knowing its depth."
       />
-      <WhatIsCordyceps />
+      <WhatIsCordyceps headingAs="h1" />
       <Sinensis />
     </PageShell>
   );

@@ -66,7 +66,7 @@ function ResearchKnowledgePage() {
         hindi="सीखा हुआ ज्ञान तब और बड़ा होता है, जब वह आगे बढ़ता है।"
         english="Learned knowledge grows even more when it is passed forward."
       />
-      <Compounds />
+      <Compounds headingAs="h1" />
       <Applications />
       <Evidence />
       <Research />

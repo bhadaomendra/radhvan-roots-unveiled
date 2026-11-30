@@ -59,7 +59,7 @@ function ContactPage() {
   return (
     <PageShell>
       <div className="py-20 lg:py-28">
-        <ContactCTA />
+        <ContactCTA headingAs="h1" />
       </div>
     </PageShell>
   );

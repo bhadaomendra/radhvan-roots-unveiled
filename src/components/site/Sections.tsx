@@ -22,18 +22,20 @@ function SectionHead({
   title,
   intro,
   align = "left",
+  as: Heading = "h2",
 }: {
   eyebrow: string;
   title: React.ReactNode;
   intro?: string;
   align?: "left" | "center";
+  as?: "h1" | "h2";
 }) {
   return (
     <div className={align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl"}>
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-5 font-display text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.05] text-bark">
+      <Heading className="mt-5 font-display text-[clamp(1.9rem,4vw,3.1rem)] leading-[1.05] text-bark">
         {title}
-      </h2>
+      </Heading>
       {intro && (
         <p className="mt-5 text-base leading-relaxed text-muted-foreground">{intro}</p>
       )}
@@ -43,17 +45,18 @@ function SectionHead({
 
 /* ---------------------------------------------------------------- What is */
 
-export function WhatIsCordyceps() {
+export function WhatIsCordyceps({ headingAs }: { headingAs?: "h1" | "h2" }) {
   return (
     <section id="what" className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-36">
       <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-24">
         <Reveal>
           <SectionHead
+            as={headingAs}
             eyebrow="Chapter one"
             title={
               <>
-                What Cordyceps
-                <span className="block italic text-ember">actually is</span>
+                What Is Cordyceps?{" "}
+                <span className="block italic text-ember">Cordyceps Militaris Explained</span>
               </>
             }
             intro="Cordyceps is a genus of ascomycete fungi that grows on insect hosts in the wild. The species used in modern nutrition, Cordyceps militaris, produces a bright orange fruiting body and is now grown entirely on sterile plant-based substrate."
@@ -224,7 +227,7 @@ const COMPOUNDS = [
   },
 ];
 
-export function Compounds() {
+export function Compounds({ headingAs }: { headingAs?: "h1" | "h2" }) {
   const [active, setActive] = useState(COMPOUNDS[0].key);
   const current = COMPOUNDS.find((c) => c.key === active)!;
 
@@ -232,12 +235,20 @@ export function Compounds() {
     <section id="compounds" className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-36">
       <Reveal>
         <SectionHead
+          as={headingAs}
           eyebrow="Chapter three"
           title={
-            <>
-              The compounds
-              <span className="italic text-ember"> worth naming</span>
-            </>
+            headingAs === "h1" ? (
+              <>
+                Cordyceps Research{" "}
+                <span className="italic text-ember">&amp; Knowledge</span>
+              </>
+            ) : (
+              <>
+                The compounds
+                <span className="italic text-ember"> worth naming</span>
+              </>
+            )
           }
           intro="Select a compound to read its role. These are the constituents laboratories actually measure — not marketing language."
         />
@@ -565,17 +576,18 @@ export function About() {
 
 /* ---------------------------------------------------------------- Why Radhvan */
 
-export function WhyRadhvan() {
+export function WhyRadhvan({ headingAs }: { headingAs?: "h1" | "h2" }) {
   return (
     <section id="why-radhvan" className="border-y border-border bg-secondary/50 py-24 lg:py-36">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHead
+            as={headingAs}
             eyebrow="Chapter eight"
             title={
               <>
-                Why{" "}
-                <span className="italic text-ember">Radhvan?</span>
+                Why Radhvan Origins:{" "}
+                <span className="italic text-ember">Our Approach to Cordyceps</span>
               </>
             }
             intro="From your first question to your first harvest — we help you understand the journey."
@@ -891,20 +903,28 @@ export function Newsletter() {
   );
 }
 
-export function ContactCTA() {
+export function ContactCTA({ headingAs }: { headingAs?: "h1" | "h2" }) {
   const whatsappUrl = useWhatsAppUrl();
   return (
     <section id="contact" className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-36">
       <Reveal>
         <div className="rounded-sm border border-border bg-card p-10 text-center lg:p-20">
           <SectionHead
+            as={headingAs}
             align="center"
             eyebrow="Connect with us"
             title={
-              <>
-                Learn more or{" "}
-                <span className="italic text-ember">start your training</span>
-              </>
+              headingAs === "h1" ? (
+                <>
+                  Contact{" "}
+                  <span className="italic text-ember">Radhvan Origins</span>
+                </>
+              ) : (
+                <>
+                  Learn more or{" "}
+                  <span className="italic text-ember">start your training</span>
+                </>
+              )
             }
           />
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-muted-foreground lg:text-lg">
