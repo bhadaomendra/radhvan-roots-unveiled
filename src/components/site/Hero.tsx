@@ -56,7 +56,7 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "page" }) {
           : "border-b border-transparent bg-background/70 backdrop-blur-[2px]"
       }`}
     >
-      <div className="mx-auto flex w-full max-w-[90rem] items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
+      <div className="mx-auto flex w-full max-w-[100rem] items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
         <Link to="/" className="flex min-w-0 shrink-0 items-center transition-opacity hover:opacity-90">
           <img
             src={logo}
@@ -217,7 +217,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-b from-parchment/55 via-parchment/25 to-parchment" />
       <div className="absolute inset-0 bg-gradient-to-r from-parchment/95 via-parchment/70 to-parchment/10 lg:from-parchment/96 lg:via-parchment/58 lg:to-transparent" />
 
-      <div className="relative mx-auto grid min-h-[100svh] w-full max-w-[90rem] grid-cols-1 items-end gap-8 px-5 pt-28 pb-12 sm:px-6 sm:pb-16 lg:grid-cols-[minmax(0,1.08fr)_minmax(260px,0.92fr)] lg:items-end lg:gap-10 lg:px-8 lg:pb-20">
+      <div className="relative mx-auto grid min-h-[100svh] w-full max-w-[100rem] grid-cols-1 items-end gap-8 px-5 pt-28 pb-12 sm:px-6 sm:pb-16 lg:grid-cols-[minmax(0,1.08fr)_minmax(260px,0.92fr)] lg:items-end lg:gap-10 lg:px-8 lg:pb-20">
         <div className="w-full max-w-3xl pb-2">
           <p className="eyebrow text-[color:var(--ember)]">
             Radhvan Origins · Cordyceps militaris
