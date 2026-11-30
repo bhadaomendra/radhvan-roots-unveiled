@@ -81,6 +81,8 @@ jobs:
           </IfModule>
 
           <IfModule mod_headers.c>
+            # HSTS: browsers use HTTPS only for 1 day. Raise max-age once verified.
+            Header always set Strict-Transport-Security "max-age=86400"
             <FilesMatch "\.(html|htm|xml|json)$">
               Header set Cache-Control "max-age=0, no-cache, no-store, must-revalidate"
               Header set Pragma "no-cache"
