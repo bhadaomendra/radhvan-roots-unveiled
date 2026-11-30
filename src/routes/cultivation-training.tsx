@@ -143,6 +143,7 @@ export const Route = createFileRoute("/cultivation-training")({
               ],
               "educationalCredentialAwarded": "Certificate issued by Radhvan Origins",
               "hasCourseInstance": { "@id": COURSE_INSTANCE_ID },
+              "offers": { "@type": "Offer", "category": "Paid" },
               "mainEntityOfPage": { "@id": `${PAGE_URL}#webpage` }
             },
             {

@@ -77,14 +77,6 @@ export const Route = createFileRoute("/")({
               "publisher": {
                 "@id": "https://radhvanorigins.com/#organization"
               }
-            },
-            {
-              "@type": "Course",
-              "name": "Cordyceps Militaris Cultivation & Research Training in India",
-              "description": "Cordyceps training in India: practical training, research-based knowledge and guidance for your cultivation journey, held at our facility in Jaipur, Rajasthan.",
-              "provider": {
-                "@id": "https://radhvanorigins.com/#organization"
-              }
             }
           ]
         }),
