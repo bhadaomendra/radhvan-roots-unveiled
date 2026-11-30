@@ -47,8 +47,8 @@ function SectionHead({
 
 export function WhatIsCordyceps({ headingAs }: { headingAs?: "h1" | "h2" }) {
   return (
-    <section id="what" className="mx-auto max-w-7xl px-6 py-24 lg:px-10 lg:py-36">
-      <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-24">
+    <section id="what" className="mx-auto max-w-7xl px-6 py-16 lg:px-10 lg:py-20">
+      <div className="grid gap-14 lg:grid-cols-[1fr_1.05fr] lg:items-start lg:gap-24">
         <Reveal>
           <SectionHead
             as={headingAs}
@@ -578,7 +578,7 @@ export function About() {
 
 export function WhyRadhvan({ headingAs }: { headingAs?: "h1" | "h2" }) {
   return (
-    <section id="why-radhvan" className="border-y border-border bg-secondary/50 py-24 lg:py-36">
+    <section id="why-radhvan" className="border-y border-border bg-secondary/50 py-16 lg:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <SectionHead
@@ -964,8 +964,8 @@ export function ContactCTA({ headingAs }: { headingAs?: "h1" | "h2" }) {
 export function Footer() {
   const whatsappUrl = useWhatsAppUrl();
   return (
-    <footer className="bg-[#1b1005] px-6 pt-16 pb-8 lg:px-10 lg:pt-20">
-      <div className="mx-auto grid max-w-7xl gap-12 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+    <footer className="bg-[#1b1005] pt-16 pb-8 lg:pt-20">
+      <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-[1.3fr_1fr_1fr_1fr] lg:px-8">
         <div>
           <div className="inline-block rounded-2xl bg-parchment px-5 py-4 shadow-sm">
             <img
@@ -1034,7 +1034,8 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="mx-auto mt-14 flex max-w-7xl flex-col items-center gap-4 border-t border-parchment/10 pt-6 text-center sm:flex-row sm:justify-between sm:text-left">
+      <div className="mx-auto mt-14 max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="flex flex-col items-center gap-4 border-t border-parchment/10 pt-6 text-center sm:flex-row sm:justify-between sm:text-left">
         <span className="font-display text-sm text-parchment/60">
           Radhvan Origins — Welcome. Together.
         </span>
@@ -1042,6 +1043,7 @@ export function Footer() {
           Educational content only. Not medical advice. © {new Date().getFullYear()}{" "}
           Radhvan Origins.
         </p>
+      </div>
       </div>
     </footer>
   );

@@ -9,7 +9,7 @@ import lab from "@/assets/cultivation-room.jpg";
 
 export function TrainingHero() {
   return (
-    <section className="relative overflow-hidden bg-parchment py-24 lg:py-36">
+    <section className="relative overflow-hidden bg-parchment py-24 lg:py-32">
       <div className="absolute inset-0 bg-gradient-to-b from-parchment/80 via-parchment/60 to-parchment" />
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <nav aria-label="Breadcrumb">
@@ -30,6 +30,8 @@ export function TrainingHero() {
           </ol>
         </nav>
         <Reveal>
+          <div className="xl:grid xl:grid-cols-[1.1fr_0.9fr] xl:items-end xl:gap-20">
+          <div>
           <p className="mt-10 eyebrow text-ember">Practical & Theoretical Training</p>
           <h1 className="mt-6 font-display text-[clamp(2.3rem,5.5vw,4.5rem)] leading-[0.98] text-bark">
             Cordyceps Militaris Cultivation Training in India
@@ -44,6 +46,8 @@ export function TrainingHero() {
             The program combines one day of in-depth theoretical learning with one full day of hands-on practical training at our own facility and laboratory in Jaipur, Rajasthan.
           </p>
 
+          </div>
+          <div>
           <div className="direct-answer-summary mt-8 rounded-sm border border-ember/30 bg-card p-6 shadow-xs max-w-3xl">
             <div className="flex items-center gap-2">
               <span className="h-2 w-2 rounded-full bg-ember"></span>
@@ -69,6 +73,8 @@ export function TrainingHero() {
             >
               Explore 2-Day Journey
             </a>
+          </div>
+          </div>
           </div>
         </Reveal>
       </div>

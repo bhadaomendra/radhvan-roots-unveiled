@@ -78,19 +78,23 @@ function GuideHero({
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-b from-parchment/80 via-parchment/60 to-parchment" />
-      <div className="relative mx-auto max-w-7xl px-6 py-28 lg:px-10 lg:py-36">
-        <p className="eyebrow text-ember">{eyebrow}</p>
-        <h1 className="mt-6 font-display text-[clamp(2.2rem,6vw,4.5rem)] leading-[0.95] text-bark">
-          {title}
-        </h1>
-        <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground lg:text-lg">
-          {description}
-        </p>
-        {intro && (
-          <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-            {intro}
+      <div className="relative mx-auto max-w-7xl px-6 py-28 lg:px-10 xl:grid xl:grid-cols-2 xl:items-end xl:gap-20">
+        <div>
+          <p className="eyebrow text-ember">{eyebrow}</p>
+          <h1 className="mt-6 font-display text-[clamp(2.2rem,6vw,4.5rem)] leading-[0.95] text-bark">
+            {title}
+          </h1>
+        </div>
+        <div>
+          <p className="mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground lg:text-lg xl:mt-0">
+            {description}
           </p>
-        )}
+          {intro && (
+            <p className="mt-6 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              {intro}
+            </p>
+          )}
+        </div>
       </div>
     </section>
   );

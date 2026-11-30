@@ -358,9 +358,9 @@ export function QuoteBlock({
 
   return (
     <section className="quote-highlight pt-24 lg:pt-28">
-      <div className="mx-auto max-w-4xl px-6 py-3 lg:py-4 text-center">
+      <div className="mx-auto max-w-7xl px-4 py-3 text-center sm:px-6 lg:px-8 lg:py-4">
         <Reveal>
-          <div className="quote-dialog mx-auto max-w-2xl">
+          <div className="quote-dialog">
             <BrandLeaves className="mx-auto h-5 w-8 opacity-60" />
             <blockquote className="mt-4">
               <p

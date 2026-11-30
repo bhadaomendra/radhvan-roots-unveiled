@@ -63,16 +63,16 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "page" }) {
             alt="Radhvan — Rooted in values, Growing with Vision"
             width={1739}
             height={630}
-            className="h-12 w-auto max-w-[190px] object-contain sm:h-14 sm:max-w-[220px] lg:h-16 lg:max-w-[250px] xl:h-20 xl:max-w-[300px]"
+            className="h-12 w-auto max-w-[190px] object-contain sm:h-14 sm:max-w-[220px] lg:h-16 lg:max-w-[250px] xl:h-[4.5rem] xl:max-w-[200px] min-[1440px]:h-20 min-[1440px]:max-w-[300px]"
           />
         </Link>
 
-        <nav className="hidden min-w-0 flex-1 items-center justify-end gap-5 lg:flex xl:gap-8">
+        <nav className="hidden min-w-0 flex-1 items-center justify-end gap-5 xl:flex 2xl:justify-between 2xl:gap-4 2xl:pl-[clamp(2rem,6vw,9rem)]">
           {NAV.map((item) => (
             <Link
               key={item.to}
               to={item.to}
-              className="whitespace-nowrap text-[0.72rem] font-bold tracking-[0.08em] text-muted-foreground uppercase transition-colors hover:text-ember xl:text-[0.78rem] xl:tracking-[0.1em]"
+              className="whitespace-nowrap text-[0.72rem] font-bold tracking-[0.08em] text-muted-foreground uppercase transition-colors hover:text-ember min-[1440px]:text-[0.78rem] min-[1440px]:tracking-[0.1em] 2xl:text-[0.86rem]"
               activeProps={{ className: "text-ember" }}
             >
               {item.label}
@@ -83,7 +83,7 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "page" }) {
             <button
               onClick={() => setGuidesOpen((v) => !v)}
               aria-expanded={guidesOpen}
-              className="flex items-center gap-1 whitespace-nowrap text-[0.72rem] font-bold tracking-[0.08em] text-muted-foreground uppercase transition-colors hover:text-ember xl:text-[0.78rem] xl:tracking-[0.1em]"
+              className="flex items-center gap-1 whitespace-nowrap text-[0.72rem] font-bold tracking-[0.08em] text-muted-foreground uppercase transition-colors hover:text-ember min-[1440px]:text-[0.78rem] min-[1440px]:tracking-[0.1em] 2xl:text-[0.86rem]"
             >
               Resources
               <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" className={`transition-transform duration-200 ${guidesOpen ? "rotate-180" : ""}`}>
@@ -106,7 +106,7 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "page" }) {
         <button
           onClick={() => setOpen(true)}
           aria-label="Open navigation"
-          className="relative z-[60] flex shrink-0 items-center justify-center rounded-full border border-border bg-background p-2.5 shadow-md lg:hidden"
+          className="relative z-[60] flex shrink-0 items-center justify-center rounded-full border border-border bg-background p-2.5 shadow-md xl:hidden"
         >
           <svg width="20" height="20" viewBox="0 0 16 16" aria-hidden="true">
             <path d="M2 4h12M2 8h12M2 12h12" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -127,7 +127,7 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "page" }) {
             role="dialog"
             aria-modal="true"
             aria-label="Site navigation"
-            className="fixed inset-0 z-[100] flex h-dvh flex-col bg-background lg:hidden"
+            className="fixed inset-0 z-[100] flex h-dvh flex-col bg-background xl:hidden"
           >
             <div className="flex h-20 items-center justify-between px-4 sm:px-6">
               <Link to="/" onClick={() => setOpen(false)} className="flex items-center">
