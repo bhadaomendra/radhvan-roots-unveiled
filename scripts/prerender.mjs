@@ -131,7 +131,10 @@ async function finishRenderRoute(router) {
         t.includes('rel="preconnect"') ||
         t.includes('rel="icon"') ||
         t.includes('href="https://fonts.googleapis.com/css2') ||
-        t.includes('href="/src/styles.css"')
+        t.includes('href="/src/styles.css"') ||
+        // The SSR bundle emits its own hashed stylesheet URL, which is never
+        // written to dist/. The static template already links the built CSS.
+        t.includes('href="/assets/styles-')
       );
     })
     .join("\n    ");
