@@ -34,13 +34,13 @@ export function TrainingHero() {
           <div>
           <p className="mt-10 eyebrow text-ember">Practical & Theoretical Training</p>
           <h1 className="mt-6 font-display text-[clamp(2.3rem,5.5vw,4.5rem)] leading-[0.98] text-bark">
-            Cordyceps Militaris Cultivation Training in India
+            Keeda Jadi (Cordyceps Militaris) Farming Training in India
           </h1>
           <p className="mt-4 font-display text-xl text-ember italic lg:text-2xl">
             Learn the Science. Understand the Process. Build Practical Confidence.
           </p>
           <p className="mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground lg:text-lg">
-            Radhvan Origins offers a structured 2-day Cordyceps training in India — a Cordyceps militaris cultivation program held at our facility and laboratory in Jaipur, open to beginners, farmers and entrepreneurs from across the country.
+            Radhvan Origins offers a 2-day keeda jadi farming training in India at its laboratory in Jaipur. The course teaches the cultivation of Cordyceps militaris and is open to beginners, farmers and entrepreneurs from across the country.
           </p>
           <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground lg:text-base">
             The program combines one day of in-depth theoretical learning with one full day of hands-on practical training at our own facility and laboratory in Jaipur, Rajasthan.
@@ -56,7 +56,7 @@ export function TrainingHero() {
               </p>
             </div>
             <p className="mt-2.5 text-sm leading-relaxed text-bark/90 font-medium">
-              Radhvan Origins provides a 2-Day Cordyceps Militaris Cultivation Training in India, conducted at our operational facility in Jaipur. The course delivers comprehensive theoretical mycology instruction and hands-on laboratory practicals covering liquid culture inoculation, substrate compounding, HEPA cleanroom sterilization, climate-controlled incubation, harvesting, and HPLC cordycepin assay verification.
+              Radhvan Origins provides a 2-Day Cordyceps Militaris Cultivation Training in India, conducted at our operational facility in Jaipur. The course delivers comprehensive theoretical mycology instruction and hands-on laboratory practicals covering mother culture preparation, liquid culture preparation and inoculation, substrate compounding, HEPA cleanroom sterilization, climate-controlled incubation, harvesting, and HPLC cordycepin assay verification.
             </p>
           </div>
 
@@ -115,6 +115,30 @@ export function QuickHighlights() {
 
 import quoteLabLeftImg from "@/assets/quote-lab-left.jpg";
 import quoteSinensisRightImg from "@/assets/quote-sinensis-right.png";
+
+/* ------------------------------------------- KEEDA JADI VS MILITARIS */
+
+export function KeedaJadiNote() {
+  return (
+    <section className="mx-auto max-w-4xl px-6 py-16 text-center lg:px-10 lg:py-20">
+      <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
+        Keeda Jadi vs Cordyceps Militaris
+      </h2>
+      <p className="mt-5 text-base leading-relaxed text-muted-foreground">
+        The name keeda jadi usually refers to the wild Himalayan fungus <em>Ophiocordyceps sinensis</em>.
+        Our training covers <em>Cordyceps militaris</em>, a related species that can be cultivated
+        indoors. It does not teach the cultivation of wild keeda jadi. See our{" "}
+        <Link
+          to="/cordyceps-vs-sinensis"
+          className="font-medium text-ember underline underline-offset-4 hover:text-bark"
+        >
+          Cordyceps militaris vs sinensis comparison
+        </Link>
+        .
+      </p>
+    </section>
+  );
+}
 
 /* ------------------------------------------------- 3. BRAND PHILOSOPHY */
 
@@ -268,7 +292,7 @@ export function TwoDayJourney() {
           <div className="text-center">
             <p className="eyebrow text-ember">Curriculum Overview</p>
             <h2 className="mt-4 font-display text-[clamp(2rem,5vw,3.5rem)] text-bark">
-              2-Day Cordyceps Training in India: Curriculum
+              2-Day Cordyceps Farming Training: Curriculum
             </h2>
             <p className="mx-auto mt-4 max-w-2xl text-base text-muted-foreground">
               A clean, structured learning progression combining theory and practical exposure.
@@ -340,6 +364,15 @@ export function TwoDayJourney() {
               </div>
             </div>
           </Reveal>
+        </div>
+
+        <div className="mx-auto mt-10 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground">
+          <p>
+            Topics include mother culture preparation, liquid culture preparation and substrate preparation.
+          </p>
+          <p className="mt-3">
+            <strong className="text-bark">Batch schedule:</strong> 2-day training on the second Saturday and Sunday of every month. Dates may change depending on the situation. Please confirm your seat with our team.
+          </p>
         </div>
       </div>
     </section>
@@ -484,7 +517,7 @@ export function FromTrainingToSetup() {
               Radhvan Origins can also provide guidance related to setting up a Cordyceps cultivation facility, helping participants understand the considerations involved in developing a suitable cultivation environment.
             </p>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Where required, further discussions can be arranged to understand the requirements of a participant's proposed location. Specific setup requirements and assistance can be discussed based on the individual project. A site visit can be discussed where appropriate and mutually agreed.
+              Where required, further discussions can be arranged to understand the requirements of a participant's proposed location. Specific setup requirements and assistance can be discussed based on the individual project. Site visits depend on your location and are arranged by mutual agreement.
             </p>
           </Reveal>
 
@@ -523,7 +556,7 @@ export function GuidanceBeyondTraining() {
             Participants can contact the Radhvan Origins team for guidance and discussion after training, including questions related to their cultivation plans.
           </p>
           <p className="mt-4 text-sm leading-relaxed text-muted-foreground lg:text-base">
-            Where a participant is planning cultivation at their own location, requirements can also be discussed remotely or through a site visit, where appropriate and mutually agreed.
+            Where a participant is planning cultivation at their own location, requirements can also be discussed remotely. Site visits depend on your location and are arranged by mutual agreement.
           </p>
         </Reveal>
       </div>
@@ -595,7 +628,7 @@ export function TrainingFAQAccordion() {
     },
     {
       q: "3. Will I learn the complete Cordyceps cultivation process?",
-      a: "Yes. The training provides an overall understanding of the major stages involved in Cordyceps cultivation, from the beginning of the cultivation process through harvesting and post-harvest understanding.",
+      a: "The training explains mother culture preparation, liquid culture preparation and substrate preparation, along with the other topics in the 2-day course.",
     },
     {
       q: "4. Where is the practical training conducted?",
@@ -603,7 +636,7 @@ export function TrainingFAQAccordion() {
     },
     {
       q: "5. Can someone from outside Jaipur or across India attend the training?",
-      a: "Yes. Participants travel from all across India to Jaipur to attend scheduled Cordyceps cultivation training batches at the Radhvan Origins lab facility.",
+      a: "Yes, anyone can attend. Participants from across India are welcome at our Jaipur lab.",
     },
     {
       q: "6. Is online training available?",
@@ -619,23 +652,23 @@ export function TrainingFAQAccordion() {
     },
     {
       q: "9. Can Radhvan help me plan my own Cordyceps cultivation setup?",
-      a: "Yes. Radhvan Origins can discuss the requirements for establishing a cultivation setup based on the participant's individual project. Where appropriate, requirements for the participant's proposed location can also be discussed through calls, online discussions or a site visit.",
+      a: "Yes. Radhvan Origins can discuss the requirements for establishing a cultivation setup based on your project, through calls or online discussions. Site visits depend on your location and are arranged by mutual agreement.",
     },
     {
       q: "10. Is guidance available after completing the training?",
-      a: "Yes. Participants can connect with the Radhvan team for guidance and discussion related to their cultivation plans. The nature of support can depend on the participant's specific requirements.",
+      a: "Yes, guidance is available remotely. Site visits depend on your location.",
     },
     {
       q: "11. Do I need to decide on my own cultivation setup before joining?",
-      a: "No. You can first attend the training to understand the cultivation process and then discuss your own setup requirements with the Radhvan team.",
+      a: "No. We suggest learning the process first and then planning your setup.",
     },
     {
       q: "12. How much does the training cost?",
-      a: "Training fees can vary based on the current program and batch. Contact Radhvan Origins for the current training fee and upcoming batch details.",
+      a: "Please connect with the Radhvan team to know the current fees.",
     },
     {
       q: "13. How can I register for the next training?",
-      a: "Contact the Radhvan Origins team to check the upcoming batch, availability, training fee and registration process.",
+      a: "Contact the Radhvan Origins team to register. We run a 2-day training on the second Saturday and Sunday of every month. Dates may change depending on the situation. Please confirm your seat with our team.",
     },
     {
       q: "14. Why choose Radhvan Origins for Cordyceps training in India?",
@@ -678,11 +711,12 @@ export function TrainingFAQAccordion() {
                     {isOpen ? "−" : "+"}
                   </span>
                 </button>
-                {isOpen && (
-                  <div className="px-6 pb-6 pt-0 text-sm leading-relaxed text-muted-foreground border-t border-border/40 mt-2 pt-4">
-                    {faq.a}
-                  </div>
-                )}
+                <div
+                  hidden={!isOpen}
+                  className="px-6 pb-6 text-sm leading-relaxed text-muted-foreground border-t border-border/40 mt-2 pt-4"
+                >
+                  {faq.a}
+                </div>
               </div>
             </Reveal>
           );

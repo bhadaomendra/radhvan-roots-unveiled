@@ -210,6 +210,16 @@ export function CordycepsVsSinensisPage() {
       imageAlt="Comparison plate showing orange Cordyceps militaris beside dried wild Cordyceps sinensis"
     >
       <Sinensis />
+      <p className="mx-auto max-w-7xl px-6 pt-16 text-base leading-relaxed text-muted-foreground lg:px-10">
+        Want to learn cultivation? Join our{" "}
+        <Link
+          to="/cultivation-training"
+          className="font-medium text-ember underline underline-offset-4 hover:text-bark"
+        >
+          keeda jadi farming training in Jaipur
+        </Link>
+        . The course covers Cordyceps militaris.
+      </p>
     </GuidePage>
   );
 }

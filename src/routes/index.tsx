@@ -109,7 +109,7 @@ function Index() {
           title="Cordyceps Training in India"
           intro="Practical, research-based Cordyceps training in India — from substrate preparation to fruiting body development, taught step by step at our Jaipur lab."
           to="/cultivation-training"
-          cta="Explore Cordyceps training"
+          cta="2-day Cordyceps farming training in Jaipur"
         />
         <SectionPreview
           eyebrow="Evidence & knowledge"

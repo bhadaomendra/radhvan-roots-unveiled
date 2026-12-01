@@ -3,6 +3,7 @@ import { PageShell } from "@/components/site/Layout";
 import {
   TrainingHero,
   QuickHighlights,
+  KeedaJadiNote,
   BrandPhilosophyQuote,
   WhyLearnCultivation,
   TwoDayJourney,
@@ -16,9 +17,9 @@ import {
   FinalCTASection,
 } from "@/components/site/TrainingSections";
 
-const TITLE = "Cordyceps Training in India | 2-Day Cultivation Course, Jaipur";
+const TITLE = "Keeda Jadi Cordyceps Farming Training in India | Jaipur";
 const DESC =
-  "Cordyceps training in India: 2-day Cordyceps militaris cultivation course at our Jaipur lab. Theory + hands-on practicals, certificate, 10–12 per batch.";
+  "Keeda jadi (Cordyceps militaris) farming training in India: 2-day theory and practical course at our Jaipur lab, certificate, 10–12 per batch.";
 const PAGE_URL = "https://radhvanorigins.com/cultivation-training";
 const ORGANIZATION_ID = "https://radhvanorigins.com/#organization";
 const COURSE_ID = `${PAGE_URL}#course`;
@@ -36,7 +37,7 @@ const FAQS_SCHEMA = [
   },
   {
     q: "3. Will I learn the complete Cordyceps cultivation process?",
-    a: "Yes. The training provides an overall understanding of the major stages involved in Cordyceps cultivation, from the beginning of the cultivation process through harvesting and post-harvest understanding.",
+    a: "The training explains mother culture preparation, liquid culture preparation and substrate preparation, along with the other topics in the 2-day course.",
   },
   {
     q: "4. Where is the practical training conducted?",
@@ -44,7 +45,7 @@ const FAQS_SCHEMA = [
   },
   {
     q: "5. Can someone from outside Jaipur or across India attend the training?",
-    a: "Yes. Participants travel from all across India to Jaipur to attend scheduled Cordyceps cultivation training batches at the Radhvan Origins lab facility.",
+    a: "Yes, anyone can attend. Participants from across India are welcome at our Jaipur lab.",
   },
   {
     q: "6. Is online training available?",
@@ -60,23 +61,23 @@ const FAQS_SCHEMA = [
   },
   {
     q: "9. Can Radhvan help me plan my own Cordyceps cultivation setup?",
-    a: "Yes. Radhvan Origins can discuss the requirements for establishing a cultivation setup based on the participant's individual project. Where appropriate, requirements for the participant's proposed location can also be discussed through calls, online discussions or a site visit.",
+    a: "Yes. Radhvan Origins can discuss the requirements for establishing a cultivation setup based on your project, through calls or online discussions. Site visits depend on your location and are arranged by mutual agreement.",
   },
   {
     q: "10. Is guidance available after completing the training?",
-    a: "Yes. Participants can connect with the Radhvan team for guidance and discussion related to their cultivation plans. The nature of support can depend on the participant's specific requirements.",
+    a: "Yes, guidance is available remotely. Site visits depend on your location.",
   },
   {
     q: "11. Do I need to decide on my own cultivation setup before joining?",
-    a: "No. You can first attend the training to understand the cultivation process and then discuss your own setup requirements with the Radhvan team.",
+    a: "No. We suggest learning the process first and then planning your setup.",
   },
   {
     q: "12. How much does the training cost?",
-    a: "Training fees can vary based on the current program and batch. Contact Radhvan Origins for the current training fee and upcoming batch details.",
+    a: "Please connect with the Radhvan team to know the current fees.",
   },
   {
     q: "13. How can I register for the next training?",
-    a: "Contact the Radhvan Origins team to check the upcoming batch, availability, training fee and registration process.",
+    a: "Contact the Radhvan Origins team to register. We run a 2-day training on the second Saturday and Sunday of every month. Dates may change depending on the situation. Please confirm your seat with our team.",
   },
   {
     q: "14. Why choose Radhvan Origins for Cordyceps training in India?",
@@ -93,7 +94,7 @@ export const Route = createFileRoute("/cultivation-training")({
       {
         name: "keywords",
         content:
-          "Cordyceps training in India, Cordyceps militaris cultivation training in India, Cordyceps cultivation course India, Cordyceps farming training India, Cordyceps training Jaipur, Cordyceps lab training Jaipur",
+          "Keeda jadi farming training in India, Cordyceps training in India, Cordyceps militaris cultivation training in India, Cordyceps cultivation course India, Cordyceps farming training India, Cordyceps training Jaipur, Cordyceps lab training Jaipur",
       },
       { property: "og:title", content: TITLE },
       { property: "og:description", content: DESC },
@@ -119,7 +120,7 @@ export const Route = createFileRoute("/cultivation-training")({
               "@type": "Course",
               "@id": COURSE_ID,
               "url": PAGE_URL,
-              "name": "Cordyceps Militaris Cultivation Training in India",
+              "name": "Keeda Jadi (Cordyceps Militaris) Farming Training in India",
               "description": DESC,
               "provider": { "@id": ORGANIZATION_ID },
               "inLanguage": "en-IN",
@@ -136,6 +137,9 @@ export const Route = createFileRoute("/cultivation-training")({
               ],
               "teaches": [
                 "Cordyceps militaris fundamentals",
+                "Mother culture preparation",
+                "Liquid culture preparation",
+                "Substrate preparation",
                 "Controlled cultivation stages",
                 "Cultivation environment observation",
                 "Growth and development",
@@ -242,6 +246,7 @@ function CultivationTrainingPage() {
     <PageShell>
       <TrainingHero />
       <QuickHighlights />
+      <KeedaJadiNote />
       <BrandPhilosophyQuote />
       <WhyLearnCultivation />
       <TwoDayJourney />
