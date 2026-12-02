@@ -116,6 +116,26 @@ collections:
           - { label: Question, name: q, widget: string }
           - { label: Answer, name: a, widget: text }
 
+      # ------------------------------------------------ Keyword targeting
+      - label: "Keyword: main keyword (one per article)"
+        name: focusKeyword
+        widget: string
+        required: false
+        hint: The one search phrase this article should rank for, e.g. "cordyceps militaris vs sinensis". Put it in the title, the first paragraph and one H2. Pick it from the Keywords list (SEO tracking).
+
+      - label: "Keyword: secondary keywords"
+        name: secondaryKeywords
+        widget: list
+        required: false
+        hint: 2 to 5 related phrases to cover naturally in the article. Do not repeat them unnaturally.
+
+      - label: "Keyword: search intent"
+        name: searchIntent
+        widget: select
+        required: false
+        options: ["Informational (learn)", "Comparison", "Commercial (compare to buy or join)", "Navigational (brand)"]
+        hint: What the reader wants. Write the article to match it.
+
       # ------------------------------------------------ On-page SEO fields
       - label: "SEO: title shown in Google"
         name: seoTitle
@@ -179,6 +199,16 @@ collections:
                 name: keywords
                 widget: string
                 required: false
+              - label: Main keyword (target)
+                name: mainKeyword
+                widget: string
+                required: false
+                hint: The one phrase this page should rank for. Only one page should target a given keyword.
+              - label: Secondary keywords (target)
+                name: secondaryKeywords
+                widget: string
+                required: false
+                hint: Comma separated related phrases.
               - label: Social share image URL
                 name: ogImage
                 widget: string
@@ -194,3 +224,65 @@ collections:
                 widget: boolean
                 default: false
                 required: false
+
+  # ---------------------------------------------------------- SEO tracking
+  - name: seo_tracking
+    label: SEO tracking
+    files:
+      - name: keywords
+        label: Keywords list
+        file: content/seo/keywords.json
+        format: json
+        fields:
+          - label: Keywords
+            name: keywords
+            widget: list
+            summary: "{{fields.keyword}} ({{fields.status}})"
+            hint: One row per keyword. Keep it to the keywords you are really targeting. This repo is public, so do not write anything private here.
+            fields:
+              - { label: Keyword, name: keyword, widget: string }
+              - { label: "Monthly searches (volume)", name: volume, widget: number, value_type: int, min: 0, required: false }
+              - { label: "Difficulty (KD, 0 to 100)", name: kd, widget: number, value_type: int, min: 0, max: 100, required: false, hint: "Lower is easier. Under 30 is a good start." }
+              - label: Search intent
+                name: intent
+                widget: select
+                required: false
+                options: ["Informational", "Comparison", "Commercial", "Navigational"]
+              - { label: "Target page (path)", name: targetPage, widget: string, required: false, hint: "Example /cultivation-training or /blog/my-article. One keyword, one page." }
+              - { label: "Our Google position", name: position, widget: number, value_type: int, min: 1, required: false, hint: "Leave empty if we do not rank in the top 100." }
+              - label: Status
+                name: status
+                widget: select
+                default: Target
+                options: ["Target", "Writing", "Published", "Ranking", "Skip"]
+              - { label: "Data source and date", name: source, widget: string, required: false, hint: "Example: Semrush India, 30 Nov 2026" }
+              - { label: Notes, name: notes, widget: text, required: false }
+
+      - name: backlinks
+        label: Off-page SEO (backlinks)
+        file: content/seo/backlinks.json
+        format: json
+        fields:
+          - label: Backlink targets
+            name: backlinks
+            widget: list
+            summary: "{{fields.site}} ({{fields.status}})"
+            hint: One row per website you want a link from. This repo is public, so do not write private contact details, prices or private emails here.
+            fields:
+              - { label: "Website (where the link should be)", name: site, widget: string, hint: "Example: a farming magazine, a directory, a university page" }
+              - { label: "Page on that website", name: sourceUrl, widget: string, required: false }
+              - label: Type
+                name: type
+                widget: select
+                required: false
+                options: ["Guest article", "Directory listing", "Business profile", "News or press", "Partner or supplier", "Forum or community", "Other"]
+              - { label: "Our page they will link to", name: targetPage, widget: string, required: false, hint: "Example /cultivation-training" }
+              - { label: "Anchor text", name: anchor, widget: string, required: false, hint: "The clickable words. Keep them natural, not always the exact keyword." }
+              - label: Status
+                name: status
+                widget: select
+                default: Idea
+                options: ["Idea", "Contacted", "Replied", "Link live", "Rejected"]
+              - { label: "Date last contacted", name: contacted, widget: datetime, time_format: false, required: false }
+              - { label: "Live link URL", name: liveUrl, widget: string, required: false, hint: "Fill when the link is live, so we can check it later." }
+              - { label: Notes, name: notes, widget: text, required: false }

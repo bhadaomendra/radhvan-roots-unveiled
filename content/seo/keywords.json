@@ -1,0 +1,56 @@
+{
+  "keywords": [
+    {
+      "keyword": "cordyceps",
+      "volume": 22200,
+      "kd": 75,
+      "intent": "Informational",
+      "targetPage": "/cordyceps-study",
+      "position": 63,
+      "status": "Target",
+      "source": "Semrush India, 30 Nov 2026",
+      "notes": "Long-term. Very competitive."
+    },
+    {
+      "keyword": "what is cordyceps",
+      "volume": 320,
+      "kd": 74,
+      "intent": "Informational",
+      "targetPage": "/cordyceps-study",
+      "position": 71,
+      "status": "Target",
+      "source": "Semrush India, 30 Nov 2026"
+    },
+    {
+      "keyword": "cordyceps meaning",
+      "volume": 170,
+      "kd": 63,
+      "intent": "Informational",
+      "targetPage": "/cordyceps-study",
+      "position": 71,
+      "status": "Target",
+      "source": "Semrush India, 30 Nov 2026"
+    },
+    {
+      "keyword": "keeda jadi farming training in india",
+      "volume": 170,
+      "kd": 6,
+      "intent": "Informational",
+      "targetPage": "/cultivation-training",
+      "status": "Published",
+      "source": "Semrush India, 30 Nov 2026",
+      "notes": "Page optimized 1 Dec 2026. Check position after 3 to 4 weeks."
+    },
+    {
+      "keyword": "cordyceps sinensis vs militaris",
+      "volume": 110,
+      "kd": 11,
+      "intent": "Comparison",
+      "targetPage": "/cordyceps-vs-sinensis",
+      "position": 82,
+      "status": "Published",
+      "source": "Semrush India, 30 Nov 2026",
+      "notes": "Comparison table also on /cordyceps-study. Check position after 3 to 4 weeks."
+    }
+  ]
+}

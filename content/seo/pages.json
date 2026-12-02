@@ -25,7 +25,8 @@
       "keywords": "What is Cordyceps, Cordyceps militaris biology, Cordyceps study, fungal biotechnology",
       "ogImage": "https://radhvanorigins.com/og-image.png",
       "canonical": "https://radhvanorigins.com/cordyceps-study",
-      "noindex": false
+      "noindex": false,
+      "mainKeyword": "what is cordyceps"
     },
     {
       "path": "/cultivation-training",
@@ -34,7 +35,8 @@
       "keywords": "Keeda jadi farming training in India, Cordyceps training in India, Cordyceps militaris cultivation training in India, Cordyceps cultivation course India, Cordyceps farming training India, Cordyceps training Jaipur, Cordyceps lab training Jaipur",
       "ogImage": "https://radhvanorigins.com/og-image.png",
       "canonical": "https://radhvanorigins.com/cultivation-training",
-      "noindex": false
+      "noindex": false,
+      "mainKeyword": "keeda jadi farming training in india"
     },
     {
       "path": "/research-knowledge",
@@ -61,7 +63,8 @@
       "keywords": "Cordyceps militaris vs Cordyceps sinensis, wild caterpillar fungus vs lab grown cordyceps, cordycepin comparison",
       "ogImage": "https://radhvanorigins.com/og-image.png",
       "canonical": "https://radhvanorigins.com/cordyceps-vs-sinensis",
-      "noindex": false
+      "noindex": false,
+      "mainKeyword": "cordyceps sinensis vs militaris"
     },
     {
       "path": "/cordycepin",

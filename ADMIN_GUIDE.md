@@ -61,6 +61,19 @@ Admin me **Page SEO (existing pages)**, **SEO for every page**, jis page ko bada
 
 Existing pages ka **body text, headings (H1/H2) aur schema (JSON-LD)** code me hai (`src/components/site/*.tsx`, `src/routes/*.tsx`). Inhe badalne ke liye developer ya Lovable chahiye. Agar yeh sab bhi admin se chahiye to agla step hai in pages ko bhi content files me convert karna.
 
+## Keywords aur Off-page SEO tracker
+
+Admin me **SEO tracking** ke andar do list hain:
+
+- **Keywords list:** har keyword ka volume, KD, intent, target page, Google position aur status (Target, Writing, Published, Ranking, Skip). Ek keyword ke liye ek hi page rakhein, warna do pages aapas me compete karte hain.
+- **Off-page SEO (backlinks):** kis website se link chahiye, kaunsa page, anchor text, status (Idea, Contacted, Replied, Link live, Rejected) aur live link ka URL.
+
+Blog article me **Keyword** section hai: main keyword (ek), secondary keywords aur search intent. **Page SEO** me har page ke liye **Main keyword (target)** aur secondary keywords hain.
+
+Ye fields sirf aapki planning ke liye hain. Inse website ya Google ke tags nahi badalte. Google ke liye wahi **SEO: keywords** field chalta hai jo pehle se tha.
+
+**Dhyan:** repo public hai, isliye in lists me private baatein (phone number, rate, private email) na likhein.
+
 ## Dhyan rakhne wali baatein
 
 - **Repo public hai**, isliye draft articles bhi GitHub par sabko dikhte hain (website par nahi). Confidential cheez draft me bhi na likhein.

@@ -8,6 +8,9 @@ cover: ""
 coverAlt: ""
 tags:
   - Guide
+focusKeyword: ""
+secondaryKeywords: []
+searchIntent: ""
 seoTitle: ""
 metaDescription: ""
 keywords: ""
