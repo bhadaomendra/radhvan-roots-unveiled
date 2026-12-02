@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell, QuoteBlock } from "@/components/site/Layout";
 import { WhatIsCordyceps } from "@/components/site/Sections";
+import { SinensisCompareTable } from "@/components/site/SinensisSections";
 
 const TITLE = "What Is Cordyceps? | Cordyceps Militaris Explained";
 const DESC =
@@ -67,18 +68,25 @@ function CordycepsStudyPage() {
       />
       <WhatIsCordyceps headingAs="h1" />
       <section id="sinensis" className="border-t border-border bg-secondary/40 py-16 lg:py-20">
-        <div className="mx-auto max-w-4xl px-6 text-center lg:px-10">
-          <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
-            The Wild Cousin: <span className="italic text-ember">Cordyceps sinensis</span>
-          </h2>
-          <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-            Also called Ophiocordyceps sinensis, yarsagumba or keeda jadi, this wild caterpillar
-            fungus is a different species from the Cordyceps militaris we cultivate. Read the full{" "}
+        <div className="mx-auto max-w-7xl px-6 lg:px-10">
+          <div className="mx-auto max-w-4xl text-center">
+            <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
+              Cordyceps militaris vs <span className="italic text-ember">Cordyceps sinensis</span>
+            </h2>
+            <p className="mt-5 text-base leading-relaxed text-muted-foreground">
+              Also called Ophiocordyceps sinensis, yarsagumba or keeda jadi, the wild caterpillar
+              fungus is a different species from the Cordyceps militaris we cultivate. Here is how
+              they compare.
+            </p>
+          </div>
+          <SinensisCompareTable className="mt-10" />
+          <p className="mt-8 text-center text-sm text-muted-foreground">
+            Want the full story with images?{" "}
             <Link
               to="/cordyceps-vs-sinensis"
               className="font-medium text-ember underline underline-offset-4 hover:text-bark"
             >
-              Cordyceps militaris vs sinensis comparison
+              Read the complete Cordyceps militaris vs sinensis comparison
             </Link>
             .
           </p>

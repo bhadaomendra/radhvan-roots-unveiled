@@ -64,6 +64,29 @@ const COMPARE = [
   },
 ];
 
+export function SinensisCompareTable({ className = "" }: { className?: string }) {
+  return (
+    <div className={`${className} overflow-hidden rounded-sm border border-border bg-card`}>
+      <div className="hidden grid-cols-[0.8fr_1.1fr_1.1fr] gap-8 border-b border-border px-7 py-4 text-[0.65rem] tracking-[0.18em] text-muted-foreground uppercase md:grid lg:px-10">
+        <span>Aspect</span>
+        <span>C. sinensis (wild)</span>
+        <span className="text-ember">C. militaris (ours)</span>
+      </div>
+      {COMPARE.map((row, i) => (
+        <Reveal key={row.label} delay={i * 60}>
+          <div className="grid gap-3 border-b border-border px-7 py-6 last:border-0 md:grid-cols-[0.8fr_1.1fr_1.1fr] md:gap-8 lg:px-10">
+            <h3 className="font-display text-lg text-bark">{row.label}</h3>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              {row.sinensis}
+            </p>
+            <p className="text-sm leading-relaxed text-bark/80">{row.militaris}</p>
+          </div>
+        </Reveal>
+      ))}
+    </div>
+  );
+}
+
 export function Sinensis() {
   return (
     <section id="sinensis" className="border-y border-border bg-secondary/40 py-24 lg:py-36">
@@ -133,24 +156,7 @@ export function Sinensis() {
           </figure>
         </Reveal>
 
-        <div className="mt-14 overflow-hidden rounded-sm border border-border bg-card">
-          <div className="hidden grid-cols-[0.8fr_1.1fr_1.1fr] gap-8 border-b border-border px-7 py-4 text-[0.65rem] tracking-[0.18em] text-muted-foreground uppercase md:grid lg:px-10">
-            <span>Aspect</span>
-            <span>C. sinensis (wild)</span>
-            <span className="text-ember">C. militaris (ours)</span>
-          </div>
-          {COMPARE.map((row, i) => (
-            <Reveal key={row.label} delay={i * 60}>
-              <div className="grid gap-3 border-b border-border px-7 py-6 last:border-0 md:grid-cols-[0.8fr_1.1fr_1.1fr] md:gap-8 lg:px-10">
-                <h3 className="font-display text-lg text-bark">{row.label}</h3>
-                <p className="text-sm leading-relaxed text-muted-foreground">
-                  {row.sinensis}
-                </p>
-                <p className="text-sm leading-relaxed text-bark/80">{row.militaris}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        <SinensisCompareTable className="mt-14" />
 
         <Reveal>
           <p className="mt-8 max-w-3xl border-l-2 border-forest pl-5 text-xs leading-relaxed text-muted-foreground">

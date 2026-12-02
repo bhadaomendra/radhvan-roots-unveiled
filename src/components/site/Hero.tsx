@@ -18,6 +18,7 @@ const GUIDES = [
   { to: "/cordyceps-study", label: "Study Cordyceps", description: "What Cordyceps actually is" },
   { to: "/cultivation-training", label: "Cultivation Process", description: "Our lab-controlled technique" },
   { to: "/research-knowledge", label: "Evidence & Compounds", description: "Bioactive properties explained" },
+  { to: "/cordyceps-vs-sinensis", label: "Militaris vs Sinensis", description: "Cultivated vs wild Cordyceps" },
   { to: "/cordyceps-faq", label: "Knowledge Base (FAQ)", description: "Safety, usage, and science" },
 ] as const;
 
