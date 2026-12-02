@@ -34,7 +34,7 @@ export function TrainingHero() {
           <div>
           <p className="mt-10 eyebrow text-ember">Practical & Theoretical Training</p>
           <h1 className="mt-6 font-display text-[clamp(2.3rem,5.5vw,4.5rem)] leading-[0.98] text-bark">
-            Keeda Jadi (Cordyceps Militaris) Farming Training in India
+            Keeda <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>adi (Cordyceps Militaris) Farming Training in India
           </h1>
           <p className="mt-4 font-display text-xl text-ember italic lg:text-2xl">
             Learn the Science. Understand the Process. Build Practical Confidence.
@@ -122,7 +122,7 @@ export function KeedaJadiNote() {
   return (
     <section className="mx-auto max-w-4xl px-6 py-16 text-center lg:px-10 lg:py-20">
       <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
-        Keeda Jadi vs Cordyceps Militaris
+        Keeda <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>adi vs Cordyceps Militaris
       </h2>
       <p className="mt-5 text-base leading-relaxed text-muted-foreground">
         The name keeda jadi usually refers to the wild Himalayan fungus <em>Ophiocordyceps sinensis</em>.

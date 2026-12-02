@@ -1,7 +1,6 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { PageShell, QuoteBlock } from "@/components/site/Layout";
 import { WhatIsCordyceps } from "@/components/site/Sections";
-import { Sinensis } from "@/components/site/SinensisSections";
 
 const TITLE = "What Is Cordyceps? | Cordyceps Militaris Explained";
 const DESC =
@@ -67,7 +66,24 @@ function CordycepsStudyPage() {
         english="Understanding nature is the first step to knowing its depth."
       />
       <WhatIsCordyceps headingAs="h1" />
-      <Sinensis />
+      <section id="sinensis" className="border-t border-border bg-secondary/40 py-16 lg:py-20">
+        <div className="mx-auto max-w-4xl px-6 text-center lg:px-10">
+          <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
+            The Wild Cousin: <span className="italic text-ember">Cordyceps sinensis</span>
+          </h2>
+          <p className="mt-5 text-base leading-relaxed text-muted-foreground">
+            Also called Ophiocordyceps sinensis, yarsagumba or keeda jadi, this wild caterpillar
+            fungus is a different species from the Cordyceps militaris we cultivate. Read the full{" "}
+            <Link
+              to="/cordyceps-vs-sinensis"
+              className="font-medium text-ember underline underline-offset-4 hover:text-bark"
+            >
+              Cordyceps militaris vs sinensis comparison
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
     </PageShell>
   );
 }
