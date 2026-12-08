@@ -5,7 +5,7 @@ date: "2026-12-08T00:00:00Z"
 author: "Radhvan Origins"
 excerpt: "A beginner-friendly guide to Cordyceps militaris, from fungal biology and laboratory basics to fruiting, harvesting and practical training."
 cover: "/images/blog/cordyceps-cultivation-guide-2.webp"
-coverAlt: "Illustration for a beginner's guide to Cordyceps militaris cultivation"
+coverAlt: "Cordyceps militaris fruiting bodies growing in cultivation jars"
 tags:
   - Guide
 focusKeyword: "Cordyceps cultivation for beginners"
@@ -47,7 +47,7 @@ With growing interest in mushroom biotechnology and specialised cultivation, *Co
 
 Learning to cultivate it involves more than understanding how mushrooms grow. It brings together fungal biology, culture maintenance, substrate preparation, sterilisation, environmental management and harvesting. A structured introduction can help make those pieces easier to understand.
 
-![Cordyceps militaris fruiting in clear cultivation jars](/images/blog/cordyceps-cultivation-guide-2.webp)
+![A cultivated Cordyceps militaris specimen held in a gloved hand](/images/blog/cordyceps-cultivation-guide-1.webp)
 
 01
 
