@@ -37,11 +37,10 @@ faq:
   - q: "Can Cordyceps militaris be cultivated commercially?"
     a: "It can be cultivated under controlled conditions. Commercial production also calls for suitable infrastructure, quality control, operational planning and market research."
 
-# A beginner’s roadmap to Cordyceps militaris cultivation
-
+# A Beginner’s Roadmap to Cordyceps Militaris Cultivation
 FIELD NOTES01 — 09
 
-## Curiosity is a good place to start.
+## Curiosity Is a Good Place to Start
 
 With growing interest in mushroom biotechnology and specialised cultivation, *Cordyceps militaris* has become an intriguing subject for aspiring cultivators, students and entrepreneurs.
 
