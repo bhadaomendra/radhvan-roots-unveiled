@@ -18,6 +18,7 @@ import { Route as CordycepsHealthBenefitsRouteImport } from './routes/cordyceps-
 import { Route as CordycepsStudyRouteImport } from './routes/cordyceps-study'
 import { Route as CordycepsVsSinensisRouteImport } from './routes/cordyceps-vs-sinensis'
 import { Route as CultivationTrainingRouteImport } from './routes/cultivation-training'
+import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as ResearchKnowledgeRouteImport } from './routes/research-knowledge'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as WhyRadhvanRouteImport } from './routes/why-radhvan'
@@ -69,6 +70,11 @@ const CultivationTrainingRoute = CultivationTrainingRouteImport.update({
   path: '/cultivation-training',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PrivacyPolicyRoute = PrivacyPolicyRouteImport.update({
+  id: '/privacy-policy',
+  path: '/privacy-policy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResearchKnowledgeRoute = ResearchKnowledgeRouteImport.update({
   id: '/research-knowledge',
   path: '/research-knowledge',
@@ -105,6 +111,7 @@ export interface FileRoutesByFullPath {
   '/cordyceps-study': typeof CordycepsStudyRoute
   '/cordyceps-vs-sinensis': typeof CordycepsVsSinensisRoute
   '/cultivation-training': typeof CultivationTrainingRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/research-knowledge': typeof ResearchKnowledgeRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/why-radhvan': typeof WhyRadhvanRoute
@@ -121,6 +128,7 @@ export interface FileRoutesByTo {
   '/cordyceps-study': typeof CordycepsStudyRoute
   '/cordyceps-vs-sinensis': typeof CordycepsVsSinensisRoute
   '/cultivation-training': typeof CultivationTrainingRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/research-knowledge': typeof ResearchKnowledgeRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/why-radhvan': typeof WhyRadhvanRoute
@@ -138,6 +146,7 @@ export interface FileRoutesById {
   '/cordyceps-study': typeof CordycepsStudyRoute
   '/cordyceps-vs-sinensis': typeof CordycepsVsSinensisRoute
   '/cultivation-training': typeof CultivationTrainingRoute
+  '/privacy-policy': typeof PrivacyPolicyRoute
   '/research-knowledge': typeof ResearchKnowledgeRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/why-radhvan': typeof WhyRadhvanRoute
@@ -156,6 +165,7 @@ export interface FileRouteTypes {
     | '/cordyceps-study'
     | '/cordyceps-vs-sinensis'
     | '/cultivation-training'
+    | '/privacy-policy'
     | '/research-knowledge'
     | '/sitemap.xml'
     | '/why-radhvan'
@@ -172,6 +182,7 @@ export interface FileRouteTypes {
     | '/cordyceps-study'
     | '/cordyceps-vs-sinensis'
     | '/cultivation-training'
+    | '/privacy-policy'
     | '/research-knowledge'
     | '/sitemap.xml'
     | '/why-radhvan'
@@ -188,6 +199,7 @@ export interface FileRouteTypes {
     | '/cordyceps-study'
     | '/cordyceps-vs-sinensis'
     | '/cultivation-training'
+    | '/privacy-policy'
     | '/research-knowledge'
     | '/sitemap.xml'
     | '/why-radhvan'
@@ -205,6 +217,7 @@ export interface RootRouteChildren {
   CordycepsStudyRoute: typeof CordycepsStudyRoute
   CordycepsVsSinensisRoute: typeof CordycepsVsSinensisRoute
   CultivationTrainingRoute: typeof CultivationTrainingRoute
+  PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   ResearchKnowledgeRoute: typeof ResearchKnowledgeRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   WhyRadhvanRoute: typeof WhyRadhvanRoute
@@ -277,6 +290,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CultivationTrainingRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/privacy-policy': {
+      id: '/privacy-policy'
+      path: '/privacy-policy'
+      fullPath: '/privacy-policy'
+      preLoaderRoute: typeof PrivacyPolicyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/research-knowledge': {
       id: '/research-knowledge'
       path: '/research-knowledge'
@@ -325,6 +345,7 @@ const rootRouteChildren: RootRouteChildren = {
   CordycepsStudyRoute: CordycepsStudyRoute,
   CordycepsVsSinensisRoute: CordycepsVsSinensisRoute,
   CultivationTrainingRoute: CultivationTrainingRoute,
+  PrivacyPolicyRoute: PrivacyPolicyRoute,
   ResearchKnowledgeRoute: ResearchKnowledgeRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   WhyRadhvanRoute: WhyRadhvanRoute,

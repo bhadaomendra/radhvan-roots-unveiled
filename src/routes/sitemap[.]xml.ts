@@ -22,6 +22,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/cultivation-training", changefreq: "monthly", priority: "0.9" },
           { path: "/research-knowledge", changefreq: "monthly", priority: "0.9" },
           { path: "/contact", changefreq: "monthly", priority: "0.7" },
+          { path: "/privacy-policy", changefreq: "yearly", priority: "0.3" },
           { path: "/cordyceps-vs-sinensis", changefreq: "monthly", priority: "0.9" },
           { path: "/cordycepin", changefreq: "monthly", priority: "0.9" },
           { path: "/cordyceps-health-benefits", changefreq: "monthly", priority: "0.9" },

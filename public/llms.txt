@@ -24,6 +24,7 @@ Radhvan Origins is a cultivation and education studio based in India. We grow Co
 - [/cordyceps-cultivation](/cordyceps-cultivation): How Cordyceps militaris is cultivated in a controlled lab environment.
 - [/cordyceps-faq](/cordyceps-faq): Frequently asked questions about Cordyceps, cordycepin, safety, sourcing and product availability.
 - [/contact](/contact): Direct inquiry for training, research collaboration, and consultation.
+- [/privacy-policy](/privacy-policy): How Radhvan Origins collects, uses and protects personal information.
 
 ## Optional
 

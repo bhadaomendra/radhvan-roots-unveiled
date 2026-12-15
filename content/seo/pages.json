@@ -57,6 +57,15 @@
       "noindex": false
     },
     {
+      "path": "/privacy-policy",
+      "title": "Privacy Policy | Radhvan Origins",
+      "description": "How Radhvan Origins collects, uses and protects your personal information when you visit radhvanorigins.com, send an inquiry or contact us.",
+      "keywords": "Radhvan Origins privacy policy",
+      "ogImage": "https://radhvanorigins.com/og-image.png",
+      "canonical": "https://radhvanorigins.com/privacy-policy",
+      "noindex": false
+    },
+    {
       "path": "/cordyceps-vs-sinensis",
       "title": "Cordyceps militaris vs Cordyceps sinensis — Radhvan Origins",
       "description": "Detailed comparison between Cordyceps militaris and wild Cordyceps sinensis: differences in biology, cordycepin concentration, lab cultivation, and sustainability.",

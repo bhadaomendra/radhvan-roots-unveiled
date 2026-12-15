@@ -1041,7 +1041,10 @@ export function Footer() {
         </span>
         <p className="max-w-md text-[0.68rem] leading-relaxed text-parchment/35">
           Educational content only. Not medical advice. © {new Date().getFullYear()}{" "}
-          Radhvan Origins.
+          Radhvan Origins.{" "}
+          <Link to="/privacy-policy" className="underline underline-offset-2 transition-colors hover:text-ember">
+            Privacy Policy
+          </Link>
         </p>
       </div>
       </div>

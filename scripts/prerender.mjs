@@ -68,6 +68,7 @@ const ROUTES = {
   "/cultivation-training": "cultivation-training.html",
   "/research-knowledge": "research-knowledge.html",
   "/contact": "contact.html",
+  "/privacy-policy": "privacy-policy.html",
   "/cordyceps-vs-sinensis": "cordyceps-vs-sinensis.html",
   "/cordycepin": "cordycepin.html",
   "/cordyceps-health-benefits": "cordyceps-health-benefits.html",
