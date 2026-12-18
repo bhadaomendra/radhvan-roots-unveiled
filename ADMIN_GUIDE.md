@@ -34,6 +34,17 @@ Draft ON rehne par article website par nahi aata. Pehle se ek `Sample post: how 
 
 Article ka address hota hai `radhvanorigins.com/blog/<slug>`. Slug khali chhodo to file ka naam (title se bana) use hota hai. **Publish ke baad slug badalna mat**, warna purane links aur Google ranking toot jate hain.
 
+## HTML code se blog article banana
+
+Agar article pehle se HTML me taiyar hai, to **Blog posts (HTML)** use karein.
+
+1. Admin me **Blog posts (HTML)**, **New HTML blog post**.
+2. Title, Summary, Cover image aur SEO fields wahi hain jo Blog posts me hain.
+3. **Article (paste HTML code here)** box me apna HTML paste karein. Sirf article ka HTML (h2, h3, p, ul, table, img). H1 mat daalein, Title hi H1 banta hai.
+4. **Draft** OFF karke **Publish**. Article `radhvanorigins.com/blog/<slug>` par aata hai, blog list, sitemap, RSS aur schema ke saath.
+
+Dhyan rakhein: poora page (`<html>`, `<body>`) paste karne par sirf `<body>` ka content liya jata hai. `<script>` tags aur `onclick` jaise inline event code security ke liye apne aap hata diye jaate hain. `<style>` tags rehte hain, par unka asar poori site par pad sakta hai, isliye inline style ya simple tags use karna behtar hai.
+
 ## On-page SEO checklist (har article ke liye)
 
 | Cheez | Kya karein |

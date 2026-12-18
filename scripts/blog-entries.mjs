@@ -3,7 +3,7 @@
 // The static build (vite.pages.config.ts) needs one real .html entry file per
 // page. Pages written by hand have theirs checked in; blog articles are added
 // from the admin panel, so their entry files are generated here from
-// content/blog/*.md and are git-ignored.
+// content/blog/*.md and content/blog-html/*.md and are git-ignored.
 //
 //   blog.html            -> /blog
 //   blog/<slug>.html     -> /blog/<slug>
@@ -19,6 +19,8 @@ import { parse as parseYaml } from "yaml";
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 export const BLOG_DIR = path.join(ROOT, "content", "blog");
+// Posts pasted as raw HTML from the admin panel ("Blog posts (HTML)").
+export const BLOG_HTML_DIR = path.join(ROOT, "content", "blog-html");
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 /** Parse "---\nyaml\n---\nbody" into { data, body }. */
@@ -29,32 +31,37 @@ export function parseFrontMatter(raw) {
   return { data: data && typeof data === "object" ? data : {}, body: m[2].trim() };
 }
 
-/** Every published (non-draft) post: [{ slug, file, data, body }]. */
+/** Every published (non-draft) post: [{ slug, file, data, body, format }]. */
 export function readPublishedPosts() {
-  if (!existsSync(BLOG_DIR)) return [];
   const seen = new Map();
   const posts = [];
 
-  for (const file of readdirSync(BLOG_DIR)
-    .filter((f) => f.endsWith(".md"))
-    .sort()) {
-    const raw = readFileSync(path.join(BLOG_DIR, file), "utf8");
-    const { data, body } = parseFrontMatter(raw);
-    if (data.draft === true) continue;
+  const sources = [
+    { dir: BLOG_DIR, rel: "content/blog", format: "markdown" },
+    { dir: BLOG_HTML_DIR, rel: "content/blog-html", format: "html" },
+  ];
 
-    const slug = String(data.slug ?? "").trim() || file.replace(/\.md$/, "");
-    if (!SLUG_RE.test(slug)) {
-      throw new Error(
-        `content/blog/${file}: invalid slug "${slug}". Use lowercase letters, numbers and hyphens only.`,
-      );
+  for (const { dir, rel, format } of sources) {
+    if (!existsSync(dir)) continue;
+    for (const file of readdirSync(dir)
+      .filter((f) => f.endsWith(".md"))
+      .sort()) {
+      const raw = readFileSync(path.join(dir, file), "utf8");
+      const { data, body } = parseFrontMatter(raw);
+      if (data.draft === true) continue;
+
+      const slug = String(data.slug ?? "").trim() || file.replace(/\.md$/, "");
+      if (!SLUG_RE.test(slug)) {
+        throw new Error(
+          `${rel}/${file}: invalid slug "${slug}". Use lowercase letters, numbers and hyphens only.`,
+        );
+      }
+      if (seen.has(slug)) {
+        throw new Error(`Duplicate blog slug "${slug}" in ${seen.get(slug)} and ${rel}/${file}`);
+      }
+      seen.set(slug, `${rel}/${file}`);
+      posts.push({ slug, file, data, body, format });
     }
-    if (seen.has(slug)) {
-      throw new Error(
-        `Duplicate blog slug "${slug}" in content/blog/${seen.get(slug)} and ${file}`,
-      );
-    }
-    seen.set(slug, file);
-    posts.push({ slug, file, data, body });
   }
   return posts;
 }

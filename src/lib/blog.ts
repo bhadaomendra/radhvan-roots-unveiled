@@ -1,8 +1,9 @@
 /**
  * Blog data layer.
  *
- * Posts live in /content/blog/*.md (YAML front matter + Markdown body) and are
- * edited from the admin panel at /admin. Vite bundles them at build time with
+ * Posts live in /content/blog/*.md (YAML front matter + Markdown body) and in
+ * /content/blog-html/*.md (YAML front matter + raw HTML body, pasted into the
+ * "Blog posts (HTML)" section of the admin panel at /admin). Vite bundles them at build time with
  * import.meta.glob, so this module works in every build the project has: the
  * static pages build, the prerender script and Lovable's TanStack Start runtime.
  */
@@ -44,7 +45,7 @@ export type BlogPost = {
 
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
-const rawFiles = import.meta.glob("/content/blog/*.md", {
+const rawFiles = import.meta.glob(["/content/blog/*.md", "/content/blog-html/*.md"], {
   query: "?raw",
   import: "default",
   eager: true,
@@ -155,10 +156,69 @@ function renderMarkdown(body: string): { html: string; headings: Heading[] } {
   return { html: md.parse(body) as string, headings };
 }
 
+/* ---------------------------------------------------------- html render */
+
+/**
+ * Prepares a pasted HTML article: keeps only the <body> of a full page, drops
+ * scripts, inline event handlers and page-level tags, demotes <h1> to <h2>
+ * (the post title is the page's only <h1>), adds ids to headings and collects
+ * them for the "In this article" list.
+ */
+function renderHtml(source: string): { html: string; headings: Heading[]; text: string } {
+  let html = source.replace(/^\uFEFF/, "");
+
+  const bodyMatch = html.match(/<body[^>]*>([\s\S]*?)<\/body>/i);
+  if (bodyMatch) html = bodyMatch[1];
+
+  html = html
+    .replace(/<!doctype[^>]*>/gi, "")
+    .replace(/<\/?(html|head|body)[^>]*>/gi, "")
+    .replace(/<title[\s\S]*?<\/title>/gi, "")
+    .replace(/<(meta|link)\b[^>]*>/gi, "")
+    .replace(/<script\b[\s\S]*?<\/script\s*>/gi, "")
+    .replace(/<script\b[^>]*>/gi, "")
+    .replace(/\son[a-z]+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, "")
+    .replace(/(href|src)\s*=\s*(["'])\s*javascript:[^"']*\2/gi, '$1="#"')
+    .trim();
+
+  const headings: Heading[] = [];
+  const used = new Map<string, number>();
+
+  html = html.replace(
+    /<h([1-6])\b([^>]*)>([\s\S]*?)<\/h\1>/gi,
+    (_m, d: string, attrs: string, inner: string) => {
+      const depth = Number(d);
+      const level = depth === 1 ? 2 : depth;
+      const text = inner.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
+      const existing = attrs.match(/\bid\s*=\s*["']([^"']+)["']/i);
+      let id = existing ? existing[1] : slugify(text);
+      const n = used.get(id) ?? 0;
+      used.set(id, n + 1);
+      if (n > 0) id = `${id}-${n + 1}`;
+      if (level <= 3) headings.push({ id, text, depth: level });
+      const cleanAttrs = attrs.replace(/\sid\s*=\s*("[^"]*"|'[^']*')/i, "");
+      return `<h${level} id="${id}"${cleanAttrs}>${inner}</h${level}>`;
+    },
+  );
+
+  // Lazy-load images that do not say otherwise.
+  html = html.replace(/<img\b(?![^>]*\bloading=)/gi, '<img loading="lazy" decoding="async"');
+
+  const text = html
+    .replace(/<style[\s\S]*?<\/style>/gi, " ")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  return { html, headings, text };
+}
+
 /* ----------------------------------------------------------- load posts */
 
 function buildPost(path: string, raw: string): BlogPost {
   const fileSlug = path.split("/").pop()!.replace(/\.md$/, "");
+  const isHtml = path.startsWith("/content/blog-html/");
   const { data, body } = splitFrontMatter(raw);
 
   const slug = str(data.slug) ?? fileSlug;
@@ -169,8 +229,20 @@ function buildPost(path: string, raw: string): BlogPost {
   }
 
   const title = str(data.title) ?? slug;
-  const { html, headings } = renderMarkdown(body);
-  const plain = stripMarkdown(body);
+  let html: string;
+  let headings: Heading[];
+  let plain: string;
+  if (isHtml) {
+    const r = renderHtml(body);
+    html = r.html;
+    headings = r.headings;
+    plain = r.text;
+  } else {
+    const r = renderMarkdown(body);
+    html = r.html;
+    headings = r.headings;
+    plain = stripMarkdown(body);
+  }
   const wordCount = plain ? plain.split(/\s+/).length : 0;
   const excerpt = str(data.excerpt) ?? (plain.length > 160 ? `${plain.slice(0, 157)}...` : plain);
 
