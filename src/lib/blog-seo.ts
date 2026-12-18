@@ -37,6 +37,7 @@ export function postHead(post: BlogPost) {
   const meta: Meta[] = [
     { title },
     { name: "description", content: description },
+    { name: "author", content: post.author },
     ...(keywords ? [{ name: "keywords", content: keywords }] : []),
     ...(post.noindex ? [{ name: "robots", content: "noindex, follow" }] : []),
     { property: "og:site_name", content: SITE_NAME },

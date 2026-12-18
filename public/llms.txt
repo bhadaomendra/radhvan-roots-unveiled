@@ -26,6 +26,12 @@ Radhvan Origins is a cultivation and education studio based in India. We grow Co
 - [/contact](/contact): Direct inquiry for training, research collaboration, and consultation.
 - [/privacy-policy](/privacy-policy): How Radhvan Origins collects, uses and protects personal information.
 
+## Blog
+
+- [/blog](/blog): Research notes, cultivation guides and lab learnings on Cordyceps militaris.
+- [/blog/beginners-roadmap-cordyceps-cultivation](/blog/beginners-roadmap-cordyceps-cultivation): A beginner's roadmap to Cordyceps militaris cultivation - biology, lab basics, substrate, fruiting, harvesting and training. By Shruti Dadhich.
+- [/blog/common-contamination-problems-cordyceps-cultivation](/blog/common-contamination-problems-cordyceps-cultivation): Common contamination problems in Cordyceps cultivation - types, early warning signs, where contamination enters, prevention and batch management. By Shruti Dadhich.
+
 ## Optional
 
 - [/llms-full.txt](/llms-full.txt): Complete detailed reference text of all research, cultivation guides and FAQ for AI models.
