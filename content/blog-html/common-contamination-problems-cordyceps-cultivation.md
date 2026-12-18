@@ -6,8 +6,8 @@ date: 2026-12-07T07:00:00.000Z
 updated: ''
 author: Radhvan Origins
 excerpt: Learn how to recognise common contamination problems in Cordyceps militaris cultivation, understand their causes, and build practical prevention routines.
-cover: ''
-coverAlt: ''
+cover: /uploads/cordyceps-contamination-cover.webp
+coverAlt: Healthy orange Cordyceps militaris in jars beside petri dishes and a substrate bag showing mould contamination on a laboratory bench
 tags:
   - Cultivation
   - Hygiene
