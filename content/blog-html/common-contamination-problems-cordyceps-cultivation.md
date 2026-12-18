@@ -6,7 +6,7 @@ date: 2026-12-07T07:00:00.000Z
 updated: ''
 author: Radhvan Origins
 excerpt: Learn how to recognise common contamination problems in Cordyceps militaris cultivation, understand their causes, and build practical prevention routines.
-cover: /uploads/WhatsApp Image 2026-12-18 at 13.22.21.jpeg
+cover: ''
 coverAlt: ''
 tags:
   - Cultivation
