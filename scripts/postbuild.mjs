@@ -220,6 +220,44 @@ async function writeRss() {
   console.log(`✓ rss.xml (${items.length} posts)`);
 }
 
+async function writeLlms() {
+  const file = path.join(DIST, "llms.txt");
+  if (!existsSync(file)) return;
+  const text = await readFile(file, "utf8");
+
+  const clean = (v) => String(v ?? "").replace(/\s+/g, " ").trim();
+  const posts = readPublishedPosts()
+    .filter((p) => p.data.noindex !== true)
+    .map((p) => ({ ...p, date: isoDate(p.data.date) ?? new Date(0).toISOString() }))
+    .sort((a, b) => b.date.localeCompare(a.date));
+
+  const lines = posts.map((p) => {
+    const title = clean(p.data.title) || p.slug;
+    const excerpt = clean(p.data.excerpt);
+    const author = clean(p.data.author);
+    const desc = [title, excerpt].filter(Boolean).join(" - ");
+    return `- [/blog/${p.slug}](/blog/${p.slug}): ${desc}${/[.!?]$/.test(desc) ? "" : "."}${author ? ` By ${author}.` : ""}`;
+  });
+
+  const section = [
+    "## Blog",
+    "",
+    "- [/blog](/blog): Research notes, cultivation guides and lab learnings on Cordyceps militaris.",
+    ...lines,
+    "",
+    "",
+  ].join("\n");
+
+  // Replace the existing "## Blog" section, or add one before "## Optional".
+  const existing = /## Blog\n[\s\S]*?(?=\n## |$)/;
+  let out;
+  if (existing.test(text)) out = text.replace(existing, section.trimEnd() + "\n");
+  else if (text.includes("## Optional")) out = text.replace("## Optional", section + "## Optional");
+  else out = text.trimEnd() + "\n\n" + section.trimEnd() + "\n";
+  await writeFile(file, out, "utf8");
+  console.log(`✓ llms.txt (${lines.length} blog posts)`);
+}
+
 async function copyBlogIndex() {
   const src = path.join(DIST, "blog.html");
   if (!existsSync(src)) return;
@@ -232,5 +270,6 @@ async function copyBlogIndex() {
 const noindex = await applyPageSeo();
 await writeSitemap(noindex);
 await writeRss();
+await writeLlms();
 await copyBlogIndex();
 console.log("Post-build done.");
