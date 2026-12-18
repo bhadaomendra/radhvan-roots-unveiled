@@ -235,7 +235,7 @@ async function writeLlms() {
     const title = clean(p.data.title) || p.slug;
     const excerpt = clean(p.data.excerpt);
     const author = clean(p.data.author);
-    const desc = [title, excerpt].filter(Boolean).join(" - ");
+    const desc = excerpt || title;
     return `- [/blog/${p.slug}](/blog/${p.slug}): ${desc}${/[.!?]$/.test(desc) ? "" : "."}${author ? ` By ${author}.` : ""}`;
   });
 
