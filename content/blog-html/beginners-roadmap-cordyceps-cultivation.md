@@ -2,7 +2,7 @@
 title: "A beginner's roadmap to Cordyceps militaris cultivation"
 slug: beginners-roadmap-cordyceps-cultivation
 date: 2026-12-18T07:30:00.000Z
-author: Radhvan Origins
+author: Shruti Dadhich
 excerpt: A beginner-friendly guide to Cordyceps militaris, from fungal biology and laboratory basics to fruiting, harvesting and practical training.
 cover: /uploads/cordyceps-cultivation-roadmap-cover.webp
 coverAlt: A gloved hand holding a cultivated Cordyceps militaris fruiting body in a laboratory
