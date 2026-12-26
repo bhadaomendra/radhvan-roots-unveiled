@@ -120,7 +120,7 @@ export const Route = createFileRoute("/cultivation-training")({
               "@type": "Course",
               "@id": COURSE_ID,
               "url": PAGE_URL,
-              "name": "Keeda Jadi (Cordyceps Militaris) Farming Training in India",
+              "name": "Cordyceps Militaris (Keeda Jadi) Training in India",
               "description": DESC,
               "provider": { "@id": ORGANIZATION_ID },
               "inLanguage": "en-IN",

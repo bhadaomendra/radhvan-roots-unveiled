@@ -34,10 +34,10 @@ export function TrainingHero() {
           <div>
           <p className="mt-10 eyebrow text-ember">Practical & Theoretical Training</p>
           <h1 className="mt-6 font-display text-[clamp(2.3rem,5.5vw,4.5rem)] leading-[0.98] text-bark">
-            Keeda Jadi (Cordyceps Militaris) Farming Training in India
+            Cordyceps Militaris (Keeda Jadi) Training in India | Jaipur
           </h1>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-bark">
-            Hum lab mein ugne wala <em>Cordyceps militaris</em> sikhate hain. Ye jungli keeda jadi (<em>Ophiocordyceps sinensis</em>) se alag species hai.
+            We teach lab-grown <em>Cordyceps militaris</em>. It is a different species from wild keeda jadi (<em>Ophiocordyceps sinensis</em>).
           </p>
           <p className="mt-4 font-display text-xl text-ember italic lg:text-2xl">
             Learn the Science. Understand the Process. Build Practical Confidence.
