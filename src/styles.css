@@ -40,7 +40,7 @@
   --color-forest: var(--forest);
   --color-parchment: var(--parchment);
   --color-ink: var(--ink);
-  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-display: "Karla", ui-sans-serif, system-ui, sans-serif;
   --font-sans: "Karla", ui-sans-serif, system-ui, sans-serif;
 }
 
