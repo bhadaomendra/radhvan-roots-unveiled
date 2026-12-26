@@ -17,7 +17,7 @@ import {
   FinalCTASection,
 } from "@/components/site/TrainingSections";
 
-const TITLE = "Keeda Jadi Cordyceps Farming Training in India | Jaipur";
+const TITLE = "Cordyceps Militaris (Keeda Jadi) Training in India | Jaipur";
 const DESC =
   "Keeda jadi (Cordyceps militaris) farming training in India: 2-day theory and practical course at our Jaipur lab, certificate, 10–12 per batch.";
 const PAGE_URL = "https://radhvanorigins.com/cultivation-training";

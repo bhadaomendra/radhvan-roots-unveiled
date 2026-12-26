@@ -34,8 +34,11 @@ export function TrainingHero() {
           <div>
           <p className="mt-10 eyebrow text-ember">Practical & Theoretical Training</p>
           <h1 className="mt-6 font-display text-[clamp(2.3rem,5.5vw,4.5rem)] leading-[0.98] text-bark">
-            Keeda <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>adi (Cordyceps Militaris) Farming Training in India
+            Keeda Jadi (Cordyceps Militaris) Farming Training in India
           </h1>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-bark">
+            Hum lab mein ugne wala <em>Cordyceps militaris</em> sikhate hain. Ye jungli keeda jadi (<em>Ophiocordyceps sinensis</em>) se alag species hai.
+          </p>
           <p className="mt-4 font-display text-xl text-ember italic lg:text-2xl">
             Learn the Science. Understand the Process. Build Practical Confidence.
           </p>
@@ -122,7 +125,7 @@ export function KeedaJadiNote() {
   return (
     <section className="mx-auto max-w-4xl px-6 py-16 text-center lg:px-10 lg:py-20">
       <h2 className="font-display text-[clamp(1.8rem,4vw,2.8rem)] text-bark">
-        Keeda <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>adi vs Cordyceps Militaris
+        Keeda Jadi vs Cordyceps Militaris
       </h2>
       <p className="mt-5 text-base leading-relaxed text-muted-foreground">
         The name keeda jadi usually refers to the wild Himalayan fungus <em>Ophiocordyceps sinensis</em>.
@@ -483,7 +486,7 @@ export function LearnAtRadhvanJaipur() {
           <Reveal delay={100}>
             <p className="eyebrow text-ember">Real Controlled Environment</p>
             <h2 className="mt-4 font-display text-[clamp(1.8rem,4vw,3rem)] leading-tight text-bark">
-              Learn at Radhvan Origins, <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>aipur
+              Learn at Radhvan Origins, Jaipur
             </h2>
             <p className="mt-6 text-base leading-relaxed text-muted-foreground lg:text-lg">
               The training is conducted at the Radhvan Origins facility and laboratory in Jaipur, with participants joining from across India, allowing them to connect theoretical concepts with a real controlled cultivation environment.
@@ -749,7 +752,7 @@ export function FinalCTASection() {
         <div className="rounded-sm border border-border bg-card p-10 text-center lg:p-20 shadow-sm">
           <p className="eyebrow text-ember">Get Started Today</p>
           <h2 className="mt-4 font-display text-[clamp(2.2rem,5vw,3.8rem)] text-bark">
-            Start Your Cordyceps Cultivation <span style={{ fontFamily: "Georgia, 'Times New Roman', serif" }}>J</span>ourney
+            Start Your Cordyceps Cultivation Journey
           </h2>
           <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-muted-foreground lg:text-lg">
             Whether you are exploring Cordyceps cultivation for the first time, evaluating a cultivation opportunity, or planning your own controlled cultivation setup, the Radhvan Origins training program provides a structured introduction to the science and practical aspects of cultivation.
