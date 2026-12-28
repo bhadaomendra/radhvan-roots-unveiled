@@ -191,7 +191,7 @@ const COMPOUNDS = [
     formula: "C₁₀H₁₃N₅O₃",
     tag: "Nucleoside",
     body: "3′-deoxyadenosine, the molecule most associated with the genus. Structurally near-identical to adenosine, which is why it is the primary marker used to grade material.",
-    marker: "Typical assay target: 0.3–1.2% by dry weight",
+    marker: "Content varies with strain and substrate",
   },
   {
     key: "adenosine",
@@ -393,7 +393,7 @@ export function Evidence() {
 /* ---------------------------------------------------------------- Process */
 
 const STEPS = [
-  ["01", "Strain selection", "Verified C. militaris cultures are maintained on slants and screened for vigour and cordycepin expression."],
+  ["01", "Strain selection", "C. militaris cultures are maintained on slants and screened for vigour."],
   ["02", "Sterile substrate", "A plant-based nutrient medium is autoclaved, cooled and inoculated inside laminar flow."],
   ["03", "Colonisation", "Mycelium runs in darkness at controlled humidity until the substrate is fully white."],
   ["04", "Fruiting", "Light, cool air and gas exchange trigger the orange stroma over several weeks."],
@@ -425,7 +425,7 @@ export function Process() {
               title={
                 <>
                   From spore to
-                  <span className="italic text-ember"> verified powder</span>
+                  <span className="italic text-ember"> dried powder</span>
                 </>
               }
               intro="Six controlled stages. Nothing wild-harvested, nothing rushed."
@@ -550,7 +550,7 @@ export function About() {
         <Reveal delay={100}>
           <div className="space-y-px overflow-hidden rounded-sm bg-border">
             {[
-              [IconFlask, "Measured, not claimed", "Every statement we publish is tied to a method or a paper — or it is marked as unknown."],
+              [IconFlask, "Evidence, not hype", "We link to published studies where we can, and say so when the evidence is weak."],
               [IconLeafShield, "Cultivated, not extracted from the wild", "Lab fruiting keeps alpine ecosystems out of the supply chain."],
               [IconMycelium, "One organism, studied deeply", "We would rather understand a single species fully than list twenty."],
             ].map(([Icon, title, body]) => {
@@ -765,7 +765,7 @@ const FAQS = [
   ],
   [
     "When will Radhvan Origins products be available?",
-    "We are still in the cultivation and verification phase. Joining the list is the only way to be notified when the first batch is released.",
+    "We are still in the cultivation phase. Joining the list is the only way to be notified when the first batch is released.",
   ],
 ];
 

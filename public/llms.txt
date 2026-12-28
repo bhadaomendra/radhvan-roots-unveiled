@@ -7,7 +7,7 @@ Radhvan Origins is a cultivation and education studio based in India. We grow Co
 ## Key Factual Knowledge
 
 - **Species**: Cordyceps militaris (cultivated fruiting body) vs Ophiocordyceps sinensis (wild Himalayan caterpillar fungus).
-- **Primary Compounds**: Cordycepin (3'-deoxyadenosine) and Adenosine measured via HPLC testing.
+- **Primary Compounds**: Cordycepin (3'-deoxyadenosine) and Adenosine, which can be measured by HPLC. We do not currently test each lot.
 - **Cultivation Medium**: Sterile plant-based media (rice/grain substrate) under strict environmental controls (light, humidity, temperature). Wild insect material is not used.
 - **Training**: Educational modules covering strain selection, substrate preparation, inoculation, environmental room control, harvesting, drying, and HPLC testing overview.
 
@@ -19,7 +19,7 @@ Radhvan Origins is a cultivation and education studio based in India. We grow Co
 - [/cultivation-training](/cultivation-training): Cordyceps training in India - 2-day hands-on Cordyceps militaris cultivation course (theory + lab practical) in Jaipur, open to learners from across India.
 - [/research-knowledge](/research-knowledge): Scientific research, compound markers, and fungal biotechnology.
 - [/cordyceps-vs-sinensis](/cordyceps-vs-sinensis): Cordyceps militaris vs Cordyceps sinensis - explains the difference between wild and cultivated species.
-- [/cordycepin](/cordycepin): Cordycepin explained - the nucleoside behind most Cordyceps research and how it is measured as a quality marker.
+- [/cordycepin](/cordycepin): Cordycepin explained - the nucleoside behind most Cordyceps research and its use as a quality marker.
 - [/cordyceps-health-benefits](/cordyceps-health-benefits): Evidence-based health benefits - cancer cell studies, mood, blood pressure, skin and joint research directions.
 - [/cordyceps-cultivation](/cordyceps-cultivation): How Cordyceps militaris is cultivated in a controlled lab environment.
 - [/cordyceps-faq](/cordyceps-faq): Frequently asked questions about Cordyceps, cordycepin, safety, sourcing and product availability.

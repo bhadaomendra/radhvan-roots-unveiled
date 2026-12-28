@@ -6,11 +6,11 @@
 
 ## 1. About Radhvan Origins
 Radhvan Origins is an educational platform, research initiative, and cultivation studio founded by Omendra Bhada in Jaipur, Rajasthan, India. 
-We specialize in *Cordyceps militaris* biotechnology, strain isolation, sterile liquid culture, grain substrate formulation, environmental room parameters, and HPLC compound verification.
+We specialize in *Cordyceps militaris* biotechnology, strain isolation, sterile liquid culture, grain substrate formulation, and environmental room parameters.
 
 ### Key Organizational Details
 - **Location**: Jaipur, Rajasthan, India
-- **Core Focus**: *Cordyceps militaris* research, educational training modules, compound testing, lab cultivation.
+- **Core Focus**: *Cordyceps militaris* research, educational training modules, lab cultivation.
 - **Website**: https://radhvanorigins.com
 - **Contact**: info@radhvanorigins.com | WhatsApp: +91 9251191528
 
@@ -23,7 +23,7 @@ We specialize in *Cordyceps militaris* biotechnology, strain isolation, sterile 
 | **Origin & Sourcing** | Lab-cultivated in controlled sterile environment | Wild-harvested from high alpine Himalayan slopes (3,000m+) |
 | **Substrate** | Sterile plant-based media (brown rice/grain + nutrient broth) | Parasitic ghost moth larvae (Thitarodes caterpillar) |
 | **Fruiting Body Structure** | Bright orange-yellow erect club-shaped stroma | Dark brown/black caterpillar-fungus hybrid complex |
-| **Cordycepin Yield** | High & reproducible (typically 0.5% - 1.2%+ by HPLC) | Extremely low to trace amounts of cordycepin |
+| **Cordycepin Yield** | Generally higher; varies with strain and substrate | Extremely low to trace amounts of cordycepin |
 | **Ecological Impact** | Sustainable, non-destructive, zero impact on wild fauna | Overharvested, endangered species, ecological strain |
 
 ---
@@ -34,7 +34,7 @@ We specialize in *Cordyceps militaris* biotechnology, strain isolation, sterile 
 - **Molecular Structure**: Purine nucleoside analogue of adenosine, lacking a 3′-hydroxyl group.
 - **Role in Research**: Primary bioactive compound and standardized quality marker for *C. militaris*.
 - **Scientific Significance**: Investigated in peer-reviewed studies for cellular growth regulation, inflammation pathways, neurotransmitter modulation, and immunological response.
-- **Quantification**: Measured precisely using High-Performance Liquid Chromatography (HPLC) with UV detection at 260 nm.
+- **Quantification**: Can be measured using High-Performance Liquid Chromatography (HPLC) with UV detection at 260 nm.
 
 ### Adenosine
 - **Molecular Structure**: Essential endogenous purine nucleoside.

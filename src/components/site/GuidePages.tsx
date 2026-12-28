@@ -236,8 +236,8 @@ export function CordycepinPage() {
         </>
       }
       description="Cordycepin (3′-deoxyadenosine) is the most studied compound in Cordyceps militaris. Learn why it is used as a quality marker and where research is heading."
-      intro="Structurally close to adenosine, cordycepin appears in cell-growth, mood, circulation, skin and joint studies. Its content is measured, not assumed."
-      directAnswer="Cordycepin (3′-deoxyadenosine) is a natural purine nucleoside analogue found in high concentrations in Cordyceps militaris. It serves as the primary scientific quality marker because of its active role in cellular growth regulation, inflammation, and metabolic research, quantified via HPLC testing."
+      intro="Structurally close to adenosine, cordycepin appears in cell-growth, mood, circulation, skin and joint studies. Its content can only be known through laboratory testing."
+      directAnswer="Cordycepin (3′-deoxyadenosine) is a natural purine nucleoside analogue found in high concentrations in Cordyceps militaris. It is widely used as a quality marker in research and can be measured by HPLC."
       image={anatomyImage}
       imageAlt="Botanical anatomy plate of Cordyceps militaris showing stroma, ascus and spore detail"
     >
@@ -279,8 +279,8 @@ export function CordycepsCultivationPage() {
           <span className="italic text-ember">cultivated in a lab</span>
         </>
       }
-      description="From verified strain to dried fruiting body: six controlled stages that make Cordyceps militaris reproducible, traceable and wild-harvest-free."
-      intro="Lab cultivation replaces alpine harvesting with sterile substrate, controlled light, and verified drying. No insects, no fragile ecosystems."
+      description="From selected strain to dried fruiting body: six controlled stages that make Cordyceps militaris reproducible, traceable and wild-harvest-free."
+      intro="Lab cultivation replaces alpine harvesting with sterile substrate, controlled light, and controlled drying. No insects, no fragile ecosystems."
       directAnswer="Cordyceps militaris lab cultivation involves six sterile stages: parent strain culture, liquid spawn propagation, substrate formulation (organic grains), sterile inoculation under laminar airflow, dark incubational colonization, and photo-induced fruiting under regulated light, temperature, and humidity."
       image={labImage}
       imageAlt="Radhvan Origins cultivation room with Cordyceps militaris jars under controlled light"

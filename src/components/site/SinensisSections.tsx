@@ -55,7 +55,7 @@ const COMPARE = [
   {
     label: "Cordycepin",
     sinensis: "Low to trace in most authenticated wild specimens.",
-    militaris: "Consistently higher and measurable, which is why it is graded by assay.",
+    militaris: "Generally higher, and measurable by laboratory assay.",
   },
   {
     label: "Supply",
