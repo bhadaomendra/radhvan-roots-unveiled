@@ -208,7 +208,7 @@ const AREAS = [
     Icon: IconFlask,
     title: "Standardisation",
     marker: "Quality first",
-    body: "Every claim above depends on how much cordycepin and adenosine the material actually contains — which is why we assay each lot rather than describe benefits.",
+    body: "Every claim above depends on how much cordycepin and adenosine the material actually contains — which only laboratory testing of the material can show. We do not currently test each lot.",
   },
 ];
 

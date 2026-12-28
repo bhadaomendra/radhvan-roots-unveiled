@@ -398,7 +398,7 @@ const STEPS = [
   ["03", "Colonisation", "Mycelium runs in darkness at controlled humidity until the substrate is fully white."],
   ["04", "Fruiting", "Light, cool air and gas exchange trigger the orange stroma over several weeks."],
   ["05", "Drying & milling", "Low-temperature drying preserves heat-sensitive constituents before uniform milling."],
-  ["06", "Verification", "Each lot is checked for identity, moisture, marker content and contaminant limits."],
+  ["06", "Testing", "We do not currently test each lot in a laboratory. HPLC is the standard method for measuring cordycepin and adenosine."],
 ];
 
 export function Process() {
